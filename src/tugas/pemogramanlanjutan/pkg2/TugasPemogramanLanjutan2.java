@@ -19,7 +19,12 @@ public class TugasPemogramanLanjutan2 {
        //menampilkan judu tabel
        System.out.println("NAMA\t ALAMAT\t TELEPON");
        System.out.println("________________________________");
-       
+       //perulangan untuk membaca setiap baris pda array data
+       for (int a = 0; a<data.length; a++){
+           String nama = data[a][0];
+           String alamat = data[a][2];
+           String telepon = data[a][1];
+       }
     }
     
 }
