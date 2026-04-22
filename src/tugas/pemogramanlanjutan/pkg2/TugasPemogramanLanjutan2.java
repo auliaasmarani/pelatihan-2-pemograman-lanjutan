@@ -16,6 +16,9 @@ public class TugasPemogramanLanjutan2 {
      */
     public static void main(String[] args) {
        String data[][] = {{"ABDUL", "085646668991", "Kediri"},{"KUSNO", "085646668992", "Trenggalek"},{"PONIRI", "085646668999", "Bojonegoro"}};
+       //menampilkan judu tabel
+       System.out.println("NAMA\t ALAMAT\t TELEPON");
+       System.out.println("________________________________");
        
     }
     
