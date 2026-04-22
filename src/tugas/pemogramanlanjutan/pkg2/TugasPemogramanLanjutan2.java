@@ -24,6 +24,18 @@ public class TugasPemogramanLanjutan2 {
            String nama = data[a][0];
            String alamat = data[a][2];
            String telepon = data[a][1];
+           
+           //menampilkan nama dan spasi
+           System.out.print(nama);
+           for (int i = nama.length(); i < 10; i++){
+               System.out.print(" ");
+           }
+           //menampilkan alamat dan spasi
+           System.out.print(alamat);
+           for (int i = alamat.length(); i < 15; i++){
+               System.out.print(" ");
+           }
+           System.out.println(telepon);
        }
     }
     
